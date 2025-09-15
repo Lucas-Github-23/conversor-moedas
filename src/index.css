@@ -1,13 +1,42 @@
-body {
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;700&display=swap');
+
+:root {
+  --font-main: 'Poppins', sans-serif;
+}
+
+body[data-theme='light'] {
+  --bg-main: #f4f7fa;
+  --bg-container: #ffffff;
+  --text-primary: #1c2127;
+  --accent-primary: #28a745;
+  --border-color: #d1d5db;
+}
+
+body[data-theme='dark'] {
+  --bg-main: #111827;
+  --bg-container: #1f2937;
+  --text-primary: #f9fafb;
+  --accent-primary: #22c55e;
+  --border-color: #4b5563;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-main);
+  background-color: var(--bg-main);
+  color: var(--text-primary);
+  transition: background-color 0.3s ease, color 0.3s ease;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+input, select, button {
+  font-family: inherit;
 }
